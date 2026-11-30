@@ -14,7 +14,7 @@ Recentemente participei do desenvolvimento do novo website da minha faculdade, p
 
 ## ℹ️ Informações detalhadas
 - **Nome:** Luiz Miguel Santos Rodrigues
-- **Idade:** 35
+- **Idade:** 36
 - **Moro em:** Praia Grande - SP, Brazil
 - **Stack:** PHP - Laravel - CodeIgnite - WordPress - BootStrap - Semantic - BD Oracle e PostGres - Azure
 - **Faculdade** Fatec Praia Grande (Análise e Desenvolvimento de Sistemas)
