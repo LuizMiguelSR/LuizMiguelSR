@@ -3,7 +3,7 @@
 Desde já agradeço muito a sua visita e gostaria de contar um pouco sobre mim.
 
 - 🔭 Atualmente estou trabalhando como desenvolvedor back end na KBRTEC, desenvolvendo em PHP, Laravel, .NET e WordPress;
-- 🌱 Estou aprendendo desenvolvimento web backend em C# .Net AspNet. 
+- 🌱 Estou aprendendo desenvolvimento de integrações com IA. 
 
 ## 💡 Sobre
 Meu nome e Luiz Miguel, sou do litoral de São Paulo, participo de comunidades de desenvolvimento web utilizando PHP e sou aluno na Fatec Praia Grande.
